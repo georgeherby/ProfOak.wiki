@@ -8,5 +8,4 @@ Examples:
 !snorlax
 !eevee
 ```
-
-[[/images/general.png|General Pokemon Output]]
+![general](https://github.com/georgeherby/ProfOak/blob/master/images/general.png)
