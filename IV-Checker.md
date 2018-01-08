@@ -1,10 +1,10 @@
 You can now get details IV details from a few pieces of information.
 
-##Not Powered Up
+### Not Powered Up
 This option is for catches or hatches that haven't been powered up. Less possible IV as the level are always round numbers eg. level 20, 21 etc.
 
 
-##Powered Up
+### Powered Up
 This option is for Pokemon that have been powered up. Will give more options as your Pokemon can be a .5 level eg. 19.5, 20.5 etc.
 
 `!golem cp=2841 hp=136 stardust=9000 poweredup=true`
