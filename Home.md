@@ -1,7 +1,7 @@
 # Prof Oak
 Click the below links for the type of command you are looking for
 
-* [Raid Boss](https://github.com/georgeherby/ProfOak/wiki/!boss)
-* [Eggs](https://github.com/georgeherby/ProfOak/wiki/!egg)
-* [Pokemon Stats/Evolutions](https://github.com/georgeherby/ProfOak/wiki/!pokemon_name)
-* [IV Checker](https://github.com/georgeherby/ProfOak/wiki/iv_check)
+* [IV Checker](https://github.com/georgeherby/ProfOak/wiki/IV-Checker)
+* [Raid Boss](https://github.com/georgeherby/ProfOak/wiki/Raid-Boss)
+* [Eggs](https://github.com/georgeherby/ProfOak/wiki/Eggs)
+* [Pokemon Stats/Evolutions](https://github.com/georgeherby/ProfOak/wiki/Pokemon-Stats)
