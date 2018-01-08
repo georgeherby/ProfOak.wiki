@@ -13,7 +13,7 @@ Example:
 !boss 5  - All Level 5 Bosses
 ```
 
-[[/images/boss_level.png|Raid Boss Level Chart]]
+![boss_level](https://github.com/georgeherby/ProfOak/blob/master/images/boss_level.png)
 
 ### !boss *pokemon_name*
 Want details about types weaknesses and type resistance as well 100IV CP and catch rates.
@@ -26,4 +26,4 @@ Example:
 !boss porygon
 ```
 
-[[/images/boss_pokemon.png|Raid Boss Pokemon]]
+![boss_pokemon](https://github.com/georgeherby/ProfOak/blob/master/images/boss_pokemon.png)
