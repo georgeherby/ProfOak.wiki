@@ -12,9 +12,7 @@ Example:
 !egg 5  - All 5km Pokemon
 !egg 10 - All 10km Pokemon
 ```
-
-[[/images/egg_distance.png|Egg Distance Chart]]
-
+![egg_distance](https://github.com/georgeherby/ProfOak/blob/master/images/egg_distance.png)
 
 ### !egg *pokemon_name*
 If you just want to know whether a pokemon is in an egg or just want details about a specific Pokemon for when it hatches.
@@ -26,7 +24,6 @@ Example:
 !egg Snorlax  - Return Snorlax egg information
 !egg Pidgey   - This is not a egg pokemon so will fail
 ```
-
-[[/images/egg_pokemon.png|Egg Pokemon Chart]]
+![egg_pokemon](https://github.com/georgeherby/ProfOak/blob/master/images/egg_pokemon.png)
 
 
